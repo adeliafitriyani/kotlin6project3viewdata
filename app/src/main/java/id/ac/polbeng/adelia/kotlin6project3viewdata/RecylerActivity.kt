@@ -20,10 +20,13 @@ class RecylerActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityRecylerBinding.inflate(layoutInflater)
         setContentView(binding.root)
+
         //custom adapter, nnt dibuatkan constructor nnti akan di buat contrut di custom adpater
         val adapter = BuahAdapter(this, dataBuah, dataGambar)
+
         //buat layout manaager
         val layoutManager = LinearLayoutManager(applicationContext)
+
         //manggil listnya
         binding.recylerView.adapter = adapter
         binding.recylerView.layoutManager = layoutManager
